@@ -35,7 +35,7 @@ I enjoy building scalable applications, implementing secure APIs, working with d
 
 **Languages**
 
-Java (8–17), SQL, TypeScript
+Java (8–25), SQL, TypeScript
 
 **Backend Development**
 
