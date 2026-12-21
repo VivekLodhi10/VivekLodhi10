@@ -27,7 +27,7 @@ I enjoy building scalable applications, implementing secure APIs, working with d
 - 🌱 Improving my knowledge of System Design, Distributed Systems and Cloud Architecture.
 - 💬 Ask me about Java, Spring Boot, REST APIs, Hibernate, SQL and Microservices.
 - 🎯 Career Goal: Build scalable backend systems and grow as a Senior Java Developer.
-- 📫 Connect with me on [LinkedIn](YOUR_LINKEDIN_URL).
+<!-- - 📫 Connect with me on [LinkedIn](YOUR_LINKEDIN_URL). -->
 
 ---
 
@@ -92,8 +92,8 @@ Hands-on implementation of distributed application components using service disc
 
 ---
 
-## 🤝 Let's Connect
+<!-- ## 🤝 Let's Connect
 
 I'm always interested in connecting with developers, discussing backend engineering and exploring opportunities to build great software.
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/VivekLodhi10)
+[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/VivekLodhi10) -->
