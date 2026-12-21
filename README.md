@@ -17,9 +17,9 @@ Here are some ideas to get you started:
 
 # Hi, I'm Vivek Lodhi 👋
 
-### Java Backend Developer | Spring Boot | Microservices
+### Software Engineer | Java | Spring Boot | Microservices
 
-I'm a Java Developer with **3+ years of experience** in developing backend applications and RESTful services using Java, Spring Boot and Microservices architecture.
+I'm a Software Engineer with **3.5+ years of experience** in developing backend applications and RESTful services using Java, Spring Boot and Microservices architecture.
 
 I enjoy building scalable applications, implementing secure APIs, working with databases, and developing event-driven systems.
 
@@ -63,7 +63,7 @@ IntelliJ IDEA, Eclipse/STS, Postman, Swagger, DBeaver
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Personal Featured Projects
 
 ### 1. Hotel Management System
 A microservices-based application designed to manage hotel operations and booking workflows.
